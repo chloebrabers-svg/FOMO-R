@@ -1,8 +1,8 @@
-# FAIR theory: FOMO_SST
+# FAIR theory: Elderly experiences of FOMO through Socioemotional Selectivity theory
 
 # Description
 
-This is a FAIR theory, see Van Lissa et al., in preparation.
+The theory predicts how much elderly people would experience FOMO predicted by personality and the Socioemotional Selectivity theory.
 
 # Interoperability
 
