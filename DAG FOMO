@@ -1,0 +1,13 @@
+
+dag {
+O7
++ Openness_Sum
++ Engagement_Sum
++ Neuroticism_Sum
++ FOMO_Sum
++ Engagement_Sum -> FOMO_Sum
++ Neuroticism_Sum -> FOMO_Sum
++ O7 -> Engagement_Sum
++ Openness_Sum -> Engagement_Sum
++ Neuroticism_Sum -> Engagement_Sum
++ }
