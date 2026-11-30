@@ -5,8 +5,7 @@
 The theory predicts how much elderly people would experience FOMO predicted by personality and the Socioemotional Selectivity theory.
 
 # Interoperability
-
-Explain what the theory can be reused for, and how.
+The graphs have been posted in  
 
 # Contributing
 
