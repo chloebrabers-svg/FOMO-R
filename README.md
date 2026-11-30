@@ -5,7 +5,9 @@
 The theory predicts how much elderly people would experience FOMO predicted by personality and the Socioemotional Selectivity theory.
 
 # Interoperability
-The graphs have been posted in  
+The scatterplots and DAG have been posted in png format for easy human/visual inspection. 
+Alongside the images, A file containing a description in DOT language has been uploaded called DAG FOMO. 
+Lastly, R.history and R.environments have been uploaded so you can inspect the steps taken and data used.  
 
 # Contributing
 
@@ -21,7 +23,8 @@ By participating in this project, you agree to abide by the [Contributor Covenan
 
 ## Related works
 
-Optionally, cite the canonical reference for the theory implemented in this repository here. This is redundant with adding the cross-reference in 'Zenodo', but may be useful nonetheless.
+This theory contains an implementation of the "Socialemotional Selectivity theory", a theory proposed by Laura L. Carstensen.
+Carstensen, L. L. (2021). Socioemotional selectivity theory: The role of perceived endings in human motivation. _The Gerontologist_, _61_(8), 1188–1196. https://doi.org/10.1093/geront/gnab116
 
 ## Citing this work
 
