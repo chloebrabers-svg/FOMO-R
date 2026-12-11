@@ -1,1 +1,11 @@
-chloe. (2026). FAIR theory: FOMO_SST (Version FOMO) [Figure]. Zenodo. https://handle.test.datacite.org/10.5072/zenodo.658705 
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Brabers"
+  given-names: "Chloe"
+  orcid: "https://orcid.org/0000-0000-0000-0000"
+title: "Fomo and Relevant Processes for Elderly"
+version: 1.0.0
+doi: 10.5072/zenodo.658704
+date-released: 2026-12-9
+url: "https://handle.test.datacite.org/10.5072/zenodo.658704"
