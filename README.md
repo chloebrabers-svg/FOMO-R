@@ -28,4 +28,4 @@ Carstensen, L. L. (2021). Socioemotional selectivity theory: The role of perceiv
 
 ## Citing this work
 
-See this project's 'Zenodo' page for the preferred citation.
+chloe. (2026). FAIR theory: FOMO_SST (Version FOMO) [Figure]. Zenodo. https://handle.test.datacite.org/10.5072/zenodo.658705
